@@ -1,6 +1,9 @@
 # Transportation
 
 - [official FOSDEM/transportation](https://fosdem.org/2026/practical/transportation/)
+
+## Public Transport
+
 - https://www.brussels.be/public-transport
 - Public transportation can be used very easily: 
     - no need to buy tickets
@@ -15,3 +18,23 @@
 - For information about current train disruptions see:
     - [belgiantrain.be - ongoing disturbances](https://www.belgiantrain.be/en/travel-info/current/ongoing-disturbances-and-works)
     - [b-europe.come - disruptions](https://www.b-europe.com/EN/Disruptions)
+
+## Coming by car
+
+The ULB has its own parking, but it's full early.
+
+### Saturdays
+
+On Saturdays, you can only park in the surrounding area (blue zone) for two hours for free with a parking disk.
+It's very hard to find a spot anyways. If you find a unoccupied spot, it's probably a reserved spot or part of a row of reserved spots.
+You better park in a garage and use public transport to go to the ULB. Or walk, if you're up to it.
+
+### Sundays
+
+On Sundays, things are easier. You can park for free in the surrounding area, for example on the Franklin Rooseveltlaan.
+Make sure not to park in a reserved spot.
+
+### Links
+
+- [Map of parking zones](https://parking.brussels/en/menu/parking-zones)
+- [Car Parks](https://www.brussels.be/car-parks)
